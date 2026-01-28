@@ -1,0 +1,223 @@
+/* أنماط صفحة من نحن */
+.about-page {
+    padding: 80px 0;
+    background: var(--bg_color);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-text h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: var(--color_heading);
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--p_color);
+    margin-bottom: 30px;
+}
+
+.mission-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.mission,
+.vision {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.mission h3,
+.vision h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--color_heading);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mission i,
+.vision i {
+    color: var(--main_color);
+}
+
+.values {
+    margin-top: 50px;
+}
+
+.values h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: var(--color_heading);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.values-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.value-item {
+    text-align: center;
+    padding: 30px 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.value-item:hover {
+    transform: translateY(-10px);
+}
+
+.value-item i {
+    font-size: 40px;
+    color: var(--main_color);
+    margin-bottom: 20px;
+}
+
+.value-item h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--color_heading);
+}
+
+.team-section {
+    margin-top: 80px;
+    padding-top: 80px;
+    border-top: 2px solid var(--border_color);
+    text-align: center;
+}
+
+.team-section h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: var(--color_heading);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.team-member {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+}
+
+.team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 5px solid var(--main_color);
+}
+
+.team-member h4 {
+    font-size: 22px;
+    margin-bottom: 5px;
+    color: var(--color_heading);
+}
+
+.team-member p {
+    color: var(--p_color);
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg_color);
+    border-radius: 50%;
+    color: var(--color_heading);
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--main_color);
+    color: white;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 80px;
+    padding: 60px 0;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-item i {
+    font-size: 50px;
+    color: var(--main_color);
+    margin-bottom: 20px;
+}
+
+.stat-item h3 {
+    font-size: 36px;
+    color: var(--color_heading);
+    margin-bottom: 10px;
+}
+
+@media (max-width: 992px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+    
+    .values-list {
+        grid-template-columns: 1fr;
+    }
+}

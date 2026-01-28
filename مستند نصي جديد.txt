@@ -1,0 +1,45 @@
+explorer/
+│
+├── index.php
+├── config.php
+├── functions.php
+│
+├── templates/
+│   ├── header.php
+│   ├── footer.php
+│   ├── auth-popup.php
+│   ├── cart-template.php
+│
+├── css/
+│   ├── style.css
+│   ├── auth.css
+│   ├── about.css
+│   ├── blog.css
+│   ├── cart.css
+│   ├── checkout.css
+│   ├── products.css
+│   └── categories.css
+│
+├── js/
+│   ├── main.js
+│   ├── auth.js
+│   ├── cart.js
+│   ├── checkout.js
+│   ├── products.js
+│   ├── about.js
+│   └── blog.js
+│
+├── pages/
+│   ├── about.php
+│   ├── blog.php
+│   ├── cart.php
+│   ├── categories.php
+│   ├── checkout.php
+│   ├── formal-clothes.php
+│   ├── casual-clothes.php
+│   ├── accessories.php
+│   └── sports.php
+│
+└── assets/
+    ├── img/
+    └── fonts/

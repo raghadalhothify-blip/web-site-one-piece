@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "name": "بدلة رسمية كلاسيكية للرجال",
+    "price": 120,
+    "old_price": 150,
+    "category": "formal",
+    "img": "img/products/formal/1.jpg",
+    "description": "بدلة رسمية عالية الجودة للرجال",
+    "material": "صوف",
+    "colors": ["أسود", "رمادي", "أزرق"],
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 2,
+    "name": "فستان رسمي للسهرات",
+    "price": 85,
+    "category": "formal",
+    "img": "img/products/formal/2.jpg",
+    "description": "فستان أنيق للسهرات والمناسبات",
+    "material": "حرير",
+    "colors": ["أسود", "أحمر", "أزرق"],
+    "sizes": ["XS", "S", "M", "L"]
+  },
+  {
+    "id": 3,
+    "name": "تيشرت قطني مريح",
+    "price": 25,
+    "old_price": 35,
+    "category": "casual",
+    "img": "img/products/casual/1.jpg",
+    "description": "تيشرت قطني عالي الجودة للارتداء اليومي",
+    "material": "قطن 100%",
+    "colors": ["أبيض", "أسود", "رمادي"],
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": 4,
+    "name": "جينز دنيم كلاسيكي",
+    "price": 45,
+    "category": "casual",
+    "img": "img/products/casual/2.jpg",
+    "description": "بنطال جينز عالي الجودة",
+    "material": "دنيم",
+    "colors": ["أزرق", "أسود", "رمادي"],
+    "sizes": ["28", "30", "32", "34", "36"]
+  },
+  {
+    "id": 5,
+    "name": "ملابس رياضية للتدريب",
+    "price": 35,
+    "category": "sports",
+    "img": "img/products/sports/1.jpg",
+    "description": "مجموعة رياضية للتدريب والجيم",
+    "material": "بوليستر",
+    "colors": ["أسود", "رمادي", "أزرق"],
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 6,
+    "name": "ساعة يد فاخرة",
+    "price": 150,
+    "old_price": 200,
+    "category": "accessories",
+    "img": "img/products/accessories/1.jpg",
+    "description": "ساعة يد فاخرة بميزات متعددة",
+    "material": "ستانلس ستيل",
+    "colors": ["فضي", "أسود", "ذهبي"],
+    "sizes": ["قياسي"]
+  }
+]
